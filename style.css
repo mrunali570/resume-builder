@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins, sans-serif;
+    background: linear-gradient(135deg, #f3e7ff, #dfe9ff);
+}
+
+.top-header {
+    text-align: center;
+    padding: 25px;
+    background: #ffffffc9;
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid #ddd;
+}
+
+/* FIX: CENTER ALL ELEMENTS */
+.container {
+    display: flex;
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 20px;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* LEFT PANEL */
+.editor-section {
+    width: 28%;
+    min-width: 250px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.editor-section button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #5c6ef8;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.delete-btn {
+    background: #ff4e4e !important;
+}
+
+.pdf-btn {
+    background: #00b894 !important;
+}
+
+/* RIGHT PREVIEW CARD */
+.resume-section {
+    width: 70%;
+    display: flex;
+    justify-content: center;
+}
+
+.resume-card {
+    width: 100%;
+    max-width: 750px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.title-main {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+h3 {
+    border-left: 4px solid #6c63ff;
+    padding-left: 10px;
+    margin-top: 25px;
+}
+
+.input-checkbox {
+    margin-right: 8px;
+}
+
+div[contenteditable="true"] {
+    border-bottom: 1px dashed #aaa;
+    padding: 3px;
+}
